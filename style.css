@@ -1,0 +1,30 @@
+.body_background {
+    background-image: url("https://media.gq.com.mx/photos/661c26b3958f2e7fe1e3e42c/master/pass/minecraft.jpg");
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#myCanvas {
+    border-width: 10px;
+    background-color: white;
+    border-style: dotted;
+}
+h2 {
+    border-radius: 10px;
+    width: 200px;
+    padding: 5px;
+}
+h3 {
+    display: inline-block;
+}
+span {
+    color: black;
+}
+#head_info {
+    width: 600px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
